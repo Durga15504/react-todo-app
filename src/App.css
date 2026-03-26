@@ -9,7 +9,7 @@ body {
   text-align: center;
   margin-top: 60px;
   background: white;
-  width: 400px;
+  width: 420px;
   margin-left: auto;
   margin-right: auto;
   padding: 20px;
@@ -18,12 +18,16 @@ body {
 }
 
 h1 {
-  margin-bottom: 20px;
+  margin-bottom: 10px;
+}
+
+p {
+  color: #555;
 }
 
 input {
   padding: 10px;
-  width: 65%;
+  width: 60%;
   border: 1px solid #ccc;
   border-radius: 5px;
   outline: none;
@@ -34,8 +38,8 @@ input:focus {
 }
 
 button {
-  padding: 10px 15px;
-  margin-left: 8px;
+  padding: 8px 12px;
+  margin-left: 6px;
   border: none;
   border-radius: 5px;
   background-color: #4caf50;
@@ -59,8 +63,19 @@ li {
   background: #f9f9f9;
   border-radius: 5px;
   display: flex;
-  justify-content: space-between;
   align-items: center;
+  gap: 8px;
+}
+
+li span {
+  flex: 1;
+  text-align: left;
+}
+
+li input {
+  flex: 1;
+  padding: 5px;
+
 }
 
 li button {
@@ -70,4 +85,3 @@ li button {
 li button:hover {
   background-color: #e60000;
 }
-
